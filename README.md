@@ -1,4 +1,4 @@
-# NNPTUDM_NguyenKhanhHuan_02-03
-# Name: Nguyen Khanh Huan
-# MSSV: 2280601086
+# NNPTUDM
+# Name: Ngô Phạm Ngọc Tú
+# MSSV: 2280603518
 # 22DTHE5
